@@ -130,7 +130,7 @@ public class OrderService {
 		// sends msg to kafka topic
 		kafkaTemplate.send(AppConstants.TOPIC, order);
 
-		return "Msg Published To Kafka Topic";
+		return "Msg is Published To Kafka Topic";
 	}
 }
 
