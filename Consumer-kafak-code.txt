@@ -132,7 +132,7 @@ public class Application {
 
 	@KafkaListener(topics = AppConstants.TOPIC, groupId="group_customer_order")
 	public void kafakSubscriberContent(String order) {
-		System.out.print("_____________ Msg fecthed From Kafka_________________");
+		System.out.print("_____________ Msg is fecthed From Kafka_________________");
 		System.out.println(order);
 		
 	}
